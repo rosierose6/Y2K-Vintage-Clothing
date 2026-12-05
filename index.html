@@ -237,10 +237,22 @@
     font-family:var(--serif);letter-spacing:.1em;
   }
 
+  /* ---------- STYLE GUIDES ---------- */
+  .guides{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .gcard{display:block;background:#fff;border:1px solid var(--line);padding:34px 30px;transition:transform .35s ease}
+  .gcard:hover{transform:translateY(-6px)}
+  .gcard h3{font-size:1.4rem;line-height:1.25;margin:12px 0 12px}
+  .gcard p:not(.eyebrow){font-size:.92rem;color:#6b5560;line-height:1.65}
+  .gcard .view{display:inline-block;margin-top:18px;font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:.62rem;border-bottom:1px solid var(--rose);padding-bottom:3px}
+  .more-head{text-align:center;margin:64px 0 22px}
+  .guide-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;max-width:960px;margin:0 auto}
+  .guide-links a{font-family:var(--serif);font-style:italic;font-size:1.02rem;color:#55434a;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s ease,border-color .2s ease}
+  .guide-links a:hover{color:var(--rose);border-color:var(--rose)}
   /* ---------- RESPONSIVE ---------- */
   @media(max-width:1024px){
     .grid{grid-template-columns:repeat(3,1fr)}
     .about-grid{grid-template-columns:1fr;gap:40px}
+    .guides{grid-template-columns:repeat(2,1fr)}
   }
   @media(max-width:760px){
     .wrap{padding:0 24px}
@@ -255,6 +267,7 @@
     .section-head h2,.closing h2{font-size:2.1rem}
     .grid{grid-template-columns:repeat(2,1fr);gap:34px 22px}
     .values{grid-template-columns:1fr;gap:46px}
+    .guides{grid-template-columns:1fr;gap:20px}
     section{padding:80px 0}
     footer .fine{flex-direction:column;gap:12px}
   }
@@ -268,6 +281,7 @@
   <nav class="primary">
     <a href="#collection">Collection</a>
     <a href="#about">About</a>
+    <a href="#guides">Guides</a>
     <a href="journal.html">Journal</a>
     <a href="https://www.depop.com/fairytqles" target="_blank" rel="noopener">Shop on Depop</a>
   </nav>
@@ -285,6 +299,7 @@
     </button>
     <a href="#collection" data-close>Collection</a>
     <a href="#about" data-close>About</a>
+    <a href="#guides" data-close>Guides</a>
     <a href="journal.html" data-close>Journal</a>
     <a href="https://www.depop.com/fairytqles" target="_blank" rel="noopener" data-close>Shop on Depop</a>
   </nav>
@@ -775,6 +790,77 @@
   </div>
 </section>
 
+<p class="divider">✿ ✧ ✿</p>
+
+<!-- STYLE GUIDES -->
+<section id="guides">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">From the Journal</p>
+      <h2>Y2K &amp; Vintage <em>Style Guides</em></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="guides">
+      <a class="gcard" href="y2k-aesthetic-thrifted-guide.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>The Y2K Aesthetic, Explained</h3>
+        <p>What makes an outfit read as Y2K, and the key pieces to hunt for secondhand.</p>
+        <span class="view">Read the guide</span>
+      </a>
+      <a class="gcard" href="fairycore-guide.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>What Is Fairycore?</h3>
+        <p>A thrifted guide to the look: the vintage pieces to find and how to wear them.</p>
+        <span class="view">Read the guide</span>
+      </a>
+      <a class="gcard" href="y2k-low-rise-jeans-guide.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>How to Find Real Y2K Low-Rise Jeans</h3>
+        <p>Rise measurements, labels and sizing for authentic early-2000s denim.</p>
+        <span class="view">Read the guide</span>
+      </a>
+      <a class="gcard" href="y2k-rhinestone-baby-tee-outfits.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>Rhinestone Baby Tee: 5 Outfit Ideas</h3>
+        <p>From low-rise denim to fairycore layers.</p>
+        <span class="view">Read the guide</span>
+      </a>
+      <a class="gcard" href="y2k-accessories-guide.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>Y2K Accessories Guide</h3>
+        <p>Butterfly clips, chokers and tiny bags that finish the look.</p>
+        <span class="view">Read the guide</span>
+      </a>
+      <a class="gcard" href="vintage-sizing-guide.html">
+        <p class="eyebrow">Style Guide</p>
+        <h3>Vintage Sizing, Decoded</h3>
+        <p>How to read vintage size labels and flat measurements.</p>
+        <span class="view">Read the guide</span>
+      </a>
+    </div>
+    <p class="eyebrow more-head">More guides</p>
+    <div class="guide-links">
+      <a href="y2k-autumn-outfit-ideas.html">Y2K Autumn Outfit Ideas</a>
+      <a href="fairycore-layering-guide.html">Fairycore Mesh, Lace &amp; Layers</a>
+      <a href="y2k-mesh-top-guide.html">How to Style a Y2K Mesh Top</a>
+      <a href="styling-vintage-modern-outfits.html">Styling Vintage Into Modern Outfits</a>
+      <a href="how-to-mix-prints.html">How to Mix Prints</a>
+      <a href="vintage-vs-reproductions.html">Real Vintage vs. Reproductions</a>
+      <a href="y2k-brands-to-look-for.html">Iconic Y2K Brands to Look For</a>
+      <a href="y2k-denim-beyond-jeans.html">Y2K Denim Beyond the Jeans</a>
+      <a href="y2k-wardrobe-under-100.html">A Y2K Wardrobe for Under $100</a>
+      <a href="how-to-wash-store-vintage.html">How to Wash &amp; Store Vintage</a>
+      <a href="thrill-of-the-thrift.html">The Thrill of the Thrift</a>
+      <a href="mint-cable-knit-sweater-outfits.html">Mint Cable Knit Sweater Outfits</a>
+      <a href="red-floral-blouse-outfits.html">Red Floral Y2K Blouse Outfits</a>
+      <a href="black-lime-floral-blouse-outfits.html">Y2K Floral Blouse, 3 Ways</a>
+      <a href="ribbon-bow-sweater-outfits.html">Coquette Ribbon Bow Sweater Outfits</a>
+      <a href="bongo-lace-trim-shorts-outfits.html">BONGO Lace-Trim Shorts Outfits</a>
+    </div>
+    <div class="collection-more"><a class="btn ghost" href="journal.html">Read the Journal</a></div>
+  </div>
+</section>
+
 <!-- CLOSING -->
 <section class="closing">
   <div class="wrap">
@@ -789,6 +875,8 @@
 <footer>
   <div class="fine">
     <span>© 2026 Y2K Vintage Clothing</span>
+    <a href="journal.html">Journal</a>
+    <a href="#guides">Style Guides</a>
     <a href="https://www.depop.com/fairytqles" target="_blank" rel="noopener">depop.com/fairytqles</a>
   </div>
   <div class="mark" aria-hidden="true">✿</div>
